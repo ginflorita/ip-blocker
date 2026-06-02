@@ -24,6 +24,10 @@ app reads saved Windows Firewall rules each time it opens.
 - Single IPv6 address
 - IPv6 CIDR range
 
+## Tutorial
+
+Watch `TUTORIAL.mp4` for a quick walkthrough.
+
 ## Notes
 
 - Administrator permission is required because Windows Firewall rules are protected.
